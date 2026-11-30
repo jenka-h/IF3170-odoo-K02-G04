@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Wizard View (FR-06: Form Konfirmasi Pembatalan Pesanan) -->
+    <record id="view_rbl_pesanan_cancel_wizard_form" model="ir.ui.view">
+        <field name="name">rbl.pesanan.cancel.wizard.form</field>
+        <field name="model">rbl.pesanan.cancel.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Konfirmasi Pembatalan Pesanan">
+                <group>
+                    <field name="pesanan_id" readonly="1"/>
+                    <field name="alasan_pembatalan" placeholder="Masukkan alasan mengapa pesanan ini dibatalkan..."/>
+                </group>
+                <footer>
+                    <button name="action_confirm_cancel" string="Ya, Batalkan Pesanan" type="object" class="btn-danger"/>
+                    <button string="Kembali" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

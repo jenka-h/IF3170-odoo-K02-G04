@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_rbl_produksi_tree" model="ir.ui.view">
+        <field name="name">rbl.produksi.tree</field>
+        <field name="model">rbl.produksi</field>
+        <field name="arch" type="xml">
+            <tree string="Bagian Produksi" editable="bottom">
+                <field name="nama_bagian"/>
+                <field name="status_aktif"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_rbl_produksi" model="ir.actions.act_window">
+        <field name="name">Bagian Produksi</field>
+        <field name="res_model">rbl.produksi</field>
+        <field name="view_mode">tree</field>
+    </record>
+</odoo>
