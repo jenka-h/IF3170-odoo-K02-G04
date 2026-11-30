@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Data Demo Bagian Produksi -->
+    <record id="produksi_bakery" model="rbl.produksi">
+        <field name="nama_bagian">Bakery</field>
+        <field name="status_aktif">True</field>
+    </record>
+
+    <record id="produksi_kitchen" model="rbl.produksi">
+        <field name="nama_bagian">Kitchen</field>
+        <field name="status_aktif">True</field>
+    </record>
+
+    <!-- Data Demo Pelanggan -->
+    <record id="customer_budi" model="res.partner">
+        <field name="name">Budi Santoso</field>
+        <field name="phone">081234567890</field>
+    </record>
+
+    <record id="customer_siti" model="res.partner">
+        <field name="name">Siti Rahmawati</field>
+        <field name="phone">085678901234</field>
+    </record>
+
+    <!-- Data Demo Produk -->
+    <record id="product_bolen_keju" model="product.product">
+        <field name="name">Bolen Keju Spesial</field>
+        <field name="lst_price">45000.0</field>
+        <field name="type">consu</field>
+    </record>
+
+    <record id="product_bolen_cokelat" model="product.product">
+        <field name="name">Bolen Cokelat Lilit</field>
+        <field name="lst_price">40000.0</field>
+        <field name="type">consu</field>
+    </record>
+
+    <!-- Data Demo Pesanan Aktif -->
+    <record id="pesanan_demo_1" model="rbl.pesanan">
+        <field name="pelanggan_id" ref="customer_budi"/>
+        <field name="kanal_pemesanan">whatsapp</field>
+        <field name="jadwal_pengambilan" eval="(DateTime.now() + relativedelta(hours=4)).strftime('%Y-%m-%d %H:%M:%S')"/>
+        <field name="produksi_id" ref="produksi_bakery"/>
+        <field name="status">proses</field>
+        <field name="prioritas">1</field>
+    </record>
+
+    <record id="pesanan_line_demo_1" model="rbl.pesanan.line">
+        <field name="pesanan_id" ref="pesanan_demo_1"/>
+        <field name="product_id" ref="product_bolen_keju"/>
+        <field name="jumlah">2.0</field>
+    </record>
+
+    <!-- Data Demo Pesanan Siap Ambil -->
+    <record id="pesanan_demo_2" model="rbl.pesanan">
+        <field name="pelanggan_id" ref="customer_siti"/>
+        <field name="kanal_pemesanan">offline</field>
+        <field name="jadwal_pengambilan" eval="(DateTime.now() + relativedelta(hours=2)).strftime('%Y-%m-%d %H:%M:%S')"/>
+        <field name="produksi_id" ref="produksi_bakery"/>
+        <field name="status">siap_ambil</field>
+        <field name="prioritas">2</field>
+    </record>
+
+    <record id="pesanan_line_demo_2" model="rbl.pesanan.line">
+        <field name="pesanan_id" ref="pesanan_demo_2"/>
+        <field name="product_id" ref="product_bolen_cokelat"/>
+        <field name="jumlah">3.0</field>
+    </record>
+</odoo>
