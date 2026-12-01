@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+acl_signal_head,signal_head,model_rbl_signal,rbl_access.g_head,1,0,0,0
+acl_signal_sp,signal_sp,model_rbl_signal,rbl_access.g_sp,1,0,0,0
+acl_signal_sb,signal_sb,model_rbl_signal,rbl_access.g_sb,1,0,0,0
+acl_signal_sk,signal_sk,model_rbl_signal,rbl_access.g_sk,1,0,0,0
+acl_signal_cp,signal_cp,model_rbl_signal,rbl_access.g_cp,1,0,0,0
+acl_signal_cb,signal_cb,model_rbl_signal,rbl_access.g_cb,1,0,0,0
+acl_signal_ck,signal_ck,model_rbl_signal,rbl_access.g_ck,1,0,0,0
+acl_signal_admin,signal_admin,model_rbl_signal,rbl_access.g_admin,1,0,0,0
+access_cancel_head,cancel head,model_rbl_cancel_wizard,rbl_access.g_head,1,1,1,1
+access_cancel_sp,cancel sp,model_rbl_cancel_wizard,rbl_access.g_sp,1,1,1,1
+access_cancel_sb,cancel sb,model_rbl_cancel_wizard,rbl_access.g_sb,1,1,1,1
+access_cancel_sk,cancel sk,model_rbl_cancel_wizard,rbl_access.g_sk,1,1,1,1
+access_cancel_cp,cancel cp,model_rbl_cancel_wizard,rbl_access.g_cp,1,1,1,1
