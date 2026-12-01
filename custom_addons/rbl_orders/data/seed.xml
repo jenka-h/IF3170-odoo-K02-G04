@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="order_number" model="ir.sequence">
+    <field name="name">Nomor Pesanan RBL</field>
+    <field name="code">rbl.pesanan</field>
+    <field name="prefix">ORD/%(year)s/</field>
+    <field name="padding">5</field>
+    <field name="company_id" eval="False"/>
+  </record>
+  <record id="category_bakery" model="rbl.category">
+    <field name="name">Bakery</field>
+  </record>
+  <record id="category_kitchen" model="rbl.category">
+    <field name="name">Kitchen</field>
+  </record>
+  <record id="area_bakery" model="rbl.area">
+    <field name="code">bakery</field>
+    <field name="name">Bakery</field>
+  </record>
+  <record id="area_kitchen" model="rbl.area">
+    <field name="code">kitchen</field>
+    <field name="name">Kitchen</field>
+  </record>
+  <record id="channel_store" model="rbl.reference">
+    <field name="family">channel</field>
+    <field name="code">store</field>
+    <field name="name">Gerai</field>
+  </record>
+  <record id="channel_wa" model="rbl.reference">
+    <field name="family">channel</field>
+    <field name="code">wa</field>
+    <field name="name">WhatsApp</field>
+  </record>
+  <record id="channel_go" model="rbl.reference">
+    <field name="family">channel</field>
+    <field name="code">go</field>
+    <field name="name">GoFood</field>
+  </record>
+  <record id="state_new" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">new</field>
+    <field name="name">Pesanan Baru</field>
+  </record>
+  <record id="state_confirmed" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">confirmed</field>
+    <field name="name">Dikonfirmasi</field>
+  </record>
+  <record id="state_production" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">production</field>
+    <field name="name">Dalam Produksi</field>
+  </record>
+  <record id="state_ready" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">ready</field>
+    <field name="name">Siap Diserahkan</field>
+  </record>
+  <record id="state_done" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">done</field>
+    <field name="name">Selesai</field>
+  </record>
+  <record id="state_cancel" model="rbl.reference">
+    <field name="family">state</field>
+    <field name="code">cancel</field>
+    <field name="name">Dibatalkan</field>
+  </record>
+</odoo>

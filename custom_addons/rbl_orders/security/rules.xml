@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="rr_category_head" model="ir.rule">
+    <field name="name">category_head</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_sp" model="ir.rule">
+    <field name="name">category_sp</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_sb" model="ir.rule">
+    <field name="name">category_sb</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_sk" model="ir.rule">
+    <field name="name">category_sk</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_cp" model="ir.rule">
+    <field name="name">category_cp</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_cb" model="ir.rule">
+    <field name="name">category_cb</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_ck" model="ir.rule">
+    <field name="name">category_ck</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_category_admin" model="ir.rule">
+    <field name="name">category_admin</field>
+    <field name="model_id" ref="model_rbl_category"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_head" model="ir.rule">
+    <field name="name">product_head</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_sp" model="ir.rule">
+    <field name="name">product_sp</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_sb" model="ir.rule">
+    <field name="name">product_sb</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_sk" model="ir.rule">
+    <field name="name">product_sk</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_cp" model="ir.rule">
+    <field name="name">product_cp</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_cb" model="ir.rule">
+    <field name="name">product_cb</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_ck" model="ir.rule">
+    <field name="name">product_ck</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_product_admin" model="ir.rule">
+    <field name="name">product_admin</field>
+    <field name="model_id" ref="model_rbl_product"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_pesanan_head" model="ir.rule">
+    <field name="name">pesanan_head</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_pesanan_sp" model="ir.rule">
+    <field name="name">pesanan_sp</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_pesanan_sb" model="ir.rule">
+    <field name="name">pesanan_sb</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_pesanan_sk" model="ir.rule">
+    <field name="name">pesanan_sk</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_pesanan_cp" model="ir.rule">
+    <field name="name">pesanan_cp</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_pesanan_cb" model="ir.rule">
+    <field name="name">pesanan_cb</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[('section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_pesanan_ck" model="ir.rule">
+    <field name="name">pesanan_ck</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[('section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_pesanan_admin" model="ir.rule">
+    <field name="name">pesanan_admin</field>
+    <field name="model_id" ref="model_rbl_pesanan"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_line_head" model="ir.rule">
+    <field name="name">line_head</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_line_sp" model="ir.rule">
+    <field name="name">line_sp</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_line_sb" model="ir.rule">
+    <field name="name">line_sb</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_line_sk" model="ir.rule">
+    <field name="name">line_sk</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_line_cp" model="ir.rule">
+    <field name="name">line_cp</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_line_cb" model="ir.rule">
+    <field name="name">line_cb</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_line_ck" model="ir.rule">
+    <field name="name">line_ck</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_line_admin" model="ir.rule">
+    <field name="name">line_admin</field>
+    <field name="model_id" ref="model_rbl_line"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_payment_head" model="ir.rule">
+    <field name="name">payment_head</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_payment_sp" model="ir.rule">
+    <field name="name">payment_sp</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_payment_sb" model="ir.rule">
+    <field name="name">payment_sb</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_payment_sk" model="ir.rule">
+    <field name="name">payment_sk</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_payment_cp" model="ir.rule">
+    <field name="name">payment_cp</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_payment_cb" model="ir.rule">
+    <field name="name">payment_cb</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_payment_ck" model="ir.rule">
+    <field name="name">payment_ck</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[('order_id.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_payment_admin" model="ir.rule">
+    <field name="name">payment_admin</field>
+    <field name="model_id" ref="model_rbl_payment"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_customer_head" model="ir.rule">
+    <field name="name">customer_head</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_customer_sp" model="ir.rule">
+    <field name="name">customer_sp</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_customer_sb" model="ir.rule">
+    <field name="name">customer_sb</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('order_ids.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_customer_sk" model="ir.rule">
+    <field name="name">customer_sk</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('order_ids.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_customer_cp" model="ir.rule">
+    <field name="name">customer_cp</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_customer_cb" model="ir.rule">
+    <field name="name">customer_cb</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[('order_ids.section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_customer_ck" model="ir.rule">
+    <field name="name">customer_ck</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[('order_ids.section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_customer_admin" model="ir.rule">
+    <field name="name">customer_admin</field>
+    <field name="model_id" ref="model_rbl_customer"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+</odoo>
