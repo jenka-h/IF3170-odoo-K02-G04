@@ -1,8 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_rbl_produksi_user,rbl.produksi user,model_rbl_produksi,group_rbl_user,1,0,0,0
-access_rbl_produksi_mgr,rbl.produksi manager,model_rbl_produksi,group_rbl_manager,1,1,1,1
-access_rbl_pesanan_user,rbl.pesanan user,model_rbl_pesanan,group_rbl_user,1,1,1,0
-access_rbl_pesanan_mgr,rbl.pesanan manager,model_rbl_pesanan,group_rbl_manager,1,1,1,1
-access_rbl_pesanan_line_user,rbl.pesanan.line user,model_rbl_pesanan_line,group_rbl_user,1,1,1,1
-access_rbl_pesanan_line_mgr,rbl.pesanan.line manager,model_rbl_pesanan_line,group_rbl_manager,1,1,1,1
-access_rbl_cancel_wizard_user,rbl.pesanan.cancel.wizard user,model_rbl_pesanan_cancel_wizard,group_rbl_user,1,1,1,1
