@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="wizard_view" model="ir.ui.view">
+    <field name="name">rbl.cancel.wizard.form</field>
+    <field name="model">rbl.cancel.wizard</field>
+    <field name="arch" type="xml">
+      <form string="Batalkan pesanan">
+        <group>
+          <field name="order_id" readonly="1"/>
+          <field name="reason"/>
+        </group>
+        <footer>
+          <button name="action_confirm" type="object" string="Batalkan Pesanan" class="btn-primary" confirm="Konfirmasi pembatalan pesanan ini?"/>
+          <button string="Kembali" special="cancel"/>
+        </footer>
+      </form>
+    </field>
+  </record>
+  <record id="cancel_action" model="ir.actions.act_window">
+    <field name="name">Batalkan Pesanan</field>
+    <field name="res_model">rbl.cancel.wizard</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+  </record>
+  <record id="order_actions" model="ir.ui.view">
+    <field name="name">rbl.pesanan.form.cycle</field>
+    <field name="model">rbl.pesanan</field>
+    <field name="inherit_id" ref="rbl_orders.order_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//header" position="inside">
+        <button name="%(cancel_action)d" type="action" string="Batalkan Pesanan" context="{'default_order_id':id}" invisible="state in ['cancel','done']" groups="rbl_access.g_head,rbl_access.g_sp,rbl_access.g_sb,rbl_access.g_sk,rbl_access.g_cp"/>
+      </xpath>
+    </field>
+  </record>
+  <record id="kanban" model="ir.ui.view">
+    <field name="name">rbl.pesanan.kanban</field>
+    <field name="model">rbl.pesanan</field>
+    <field name="arch" type="xml">
+      <kanban default_group_by="state" records_draggable="0" create="0" group_create="0">
+        <field name="state"/>
+        <templates>
+          <t t-name="kanban-box">
+            <div class="oe_kanban_global_click">
+              <strong>
+                <field name="name"/>
+              </strong>
+              <div>
+                <field name="customer_id"/>
+              </div>
+              <div>
+                <field name="pickup"/>
+              </div>
+              <div>
+                <field name="pic_id"/>
+              </div>
+            </div>
+          </t>
+        </templates>
+      </kanban>
+    </field>
+  </record>
+  <record id="board" model="ir.actions.act_window">
+    <field name="name">Pemenuhan Pesanan</field>
+    <field name="res_model">rbl.pesanan</field>
+    <field name="view_mode">kanban,tree,form</field>
+  </record>
+  <menuitem id="menu_board" action="board" parent="rbl_orders.menu_native"/>
+</odoo>
