@@ -1,7 +1,5 @@
 # Bagian 3 · rbl_cycle
 
-Salin folder ini ke `custom_addons/rbl_cycle` pada fork tim. Dependensi langsung: `rbl_orders`. Untuk demonstrasi seluruh alur gunakan paket integrasi.
-
 | FR | UC | Tugas |
 |---|---|---|
 | FR-06 | UC-04 | Kepala Toko, supervisor terkait atau SC Pelayanan mengisi alasan dan mengonfirmasi pembatalan. Pesanan terminal tidak dapat dibatalkan. |
@@ -11,7 +9,7 @@ Salin folder ini ke `custom_addons/rbl_cycle` pada fork tim. Dependensi langsung
 
 Model dan aturan bisnis berada di `models/domain.py`. Aturan akses berada di `security/`. Layar interaktif berada di `static/src/`. Pengujian yang dimiliki bagian ini ada di `tests/test_fr.py`.
 
-Perintah dari akar repositori (gunakan basis data uji terpisah):
+Perintah dari akar repositori:
 
 ```bash
 docker compose run --rm -T web odoo -d rbl_test_3 -i rbl_cycle --without-demo=all --test-tags /rbl_cycle --test-enable --stop-after-init
