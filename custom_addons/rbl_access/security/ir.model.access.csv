@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+acl_audit_head,audit_head,model_rbl_audit,rbl_access.g_head,1,0,0,0
+acl_audit_sp,audit_sp,model_rbl_audit,rbl_access.g_sp,1,0,0,0
+acl_audit_sk,audit_sk,model_rbl_audit,rbl_access.g_sk,1,0,0,0
+acl_audit_sb,audit_sb,model_rbl_audit,rbl_access.g_sb,1,0,0,0
+acl_audit_tech,audit_tech,model_rbl_audit,rbl_access.g_tech,1,0,0,0
