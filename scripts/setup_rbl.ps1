@@ -12,7 +12,8 @@ if (!$dbName) { $dbName='odoo_app' }
 docker compose config -q; Check
 docker compose up -d --wait db; Check
 docker compose stop web; Check
-docker compose run --rm -T web odoo -d $dbName -i rbl_monitor --without-demo=all --stop-after-init; Check
+$addon = if (Test-Path 'custom_addons/rbl_monitor/__manifest__.py') { 'rbl_monitor' } else { 'rbl_capacity' }
+docker compose run --rm -T web odoo -d $dbName -i $addon --without-demo=all --stop-after-init; Check
 if ($Demo) {
   if (!$env:RBL_DEMO_PASSWORD) { $env:RBL_DEMO_PASSWORD='DemoRBL-17-lokal' }
   Get-Content scripts/seed_rbl.py -Raw | docker compose run --rm -T -e RBL_DEMO_PASSWORD web odoo shell -d $dbName --no-http; Check

@@ -15,7 +15,11 @@ db_name=$(sed -n 's/^ODOO_DB_NAME=//p' .env | tr -d '\r')
 db_name=${db_name:-odoo_app}
 docker compose up -d --wait db
 docker compose stop web
-docker compose run --rm -T web odoo -d "$db_name" -i rbl_monitor --without-demo=all --stop-after-init
+addon=rbl_capacity
+if [[ -f custom_addons/rbl_monitor/__manifest__.py ]]; then
+  addon=rbl_monitor
+fi
+docker compose run --rm -T web odoo -d "$db_name" -i "$addon" --without-demo=all --stop-after-init
 if [[ "${1:-}" == "--demo" ]]; then
   export RBL_DEMO_PASSWORD=${RBL_DEMO_PASSWORD:-DemoRBL-17-lokal}
   docker compose run --rm -T -e RBL_DEMO_PASSWORD web odoo shell -d "$db_name" --no-http < scripts/seed_rbl.py

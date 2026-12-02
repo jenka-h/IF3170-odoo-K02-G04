@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="rr_capacity_head" model="ir.rule">
+    <field name="name">capacity_head</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_capacity_sp" model="ir.rule">
+    <field name="name">capacity_sp</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_capacity_sb" model="ir.rule">
+    <field name="name">capacity_sb</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_capacity_sk" model="ir.rule">
+    <field name="name">capacity_sk</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_capacity_cp" model="ir.rule">
+    <field name="name">capacity_cp</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cp'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+  <record id="rr_capacity_cb" model="ir.rule">
+    <field name="name">capacity_cb</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_cb'))]"/>
+    <field name="domain_force">[('section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_capacity_ck" model="ir.rule">
+    <field name="name">capacity_ck</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_ck'))]"/>
+    <field name="domain_force">[('section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_capacity_admin" model="ir.rule">
+    <field name="name">capacity_admin</field>
+    <field name="model_id" ref="model_rbl_capacity"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_admin'))]"/>
+    <field name="domain_force">[]</field>
+  </record>
+</odoo>

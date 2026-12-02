@@ -126,7 +126,10 @@ if not env["ir.config_parameter"].sudo().get_param("rbl.demo_seeded"):
                 confirmed=True,
             )
         )
-    env["rbl.report"].sudo()._tick()
+    if "rbl.report" in env:
+        env["rbl.report"].sudo()._tick()
+    else:
+        env["rbl.service"].sudo()._escalate_active_orders()
     env["ir.config_parameter"].sudo().set_param("rbl.demo_seeded", "1")
 env.cr.commit()
 print("Data demo SIP3T-RBL siap. Login: " + ", ".join("demo." + r for r in ROLES))
