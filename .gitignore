@@ -34,3 +34,6 @@ dump/*
 
 # Logs
 *.log
+
+# Override lokal (mis. membuka port DB untuk DBeaver)
+docker-compose.override.yml
