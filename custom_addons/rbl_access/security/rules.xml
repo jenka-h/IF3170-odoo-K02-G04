@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="rr_audit_head" model="ir.rule">
+    <field name="name">audit_head</field>
+    <field name="model_id" ref="model_rbl_audit"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_head'))]"/>
+    <field name="domain_force">[('section', '!=', 'teknis')]</field>
+  </record>
+  <record id="rr_audit_sp" model="ir.rule">
+    <field name="name">audit_sp</field>
+    <field name="model_id" ref="model_rbl_audit"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sp'))]"/>
+    <field name="domain_force">[('section', '!=', 'teknis')]</field>
+  </record>
+  <record id="rr_audit_sk" model="ir.rule">
+    <field name="name">audit_sk</field>
+    <field name="model_id" ref="model_rbl_audit"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sk'))]"/>
+    <field name="domain_force">[('section', '=', 'kitchen')]</field>
+  </record>
+  <record id="rr_audit_sb" model="ir.rule">
+    <field name="name">audit_sb</field>
+    <field name="model_id" ref="model_rbl_audit"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_sb'))]"/>
+    <field name="domain_force">[('section', '=', 'bakery')]</field>
+  </record>
+  <record id="rr_audit_tech" model="ir.rule">
+    <field name="name">audit_tech</field>
+    <field name="model_id" ref="model_rbl_audit"/>
+    <field name="groups" eval="[(4,ref('rbl_access.g_tech'))]"/>
+    <field name="domain_force">[('section', '=', 'teknis')]</field>
+  </record>
+</odoo>
