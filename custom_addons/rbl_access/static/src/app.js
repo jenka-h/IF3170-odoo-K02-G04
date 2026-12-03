@@ -113,7 +113,7 @@ const kpis = (ls) =>
     )
     .join("") +
   "</div>";
-const input = (k, t, v = "", type = "text", required = false) =>
+const input = (k, t, v = "", type = "text", required = false, step = "any") =>
   "<label>" +
   esc(t) +
   '<input name="' +
@@ -124,7 +124,7 @@ const input = (k, t, v = "", type = "text", required = false) =>
   esc(v) +
   '" ' +
   (required ? "required" : "") +
-  (type === "number" ? ' step="any" min="0"' : "") +
+  (type === "number" ? ' step="' + esc(step) + '" min="0"' : "") +
   "/></label>";
 const options = (opts, v) =>
   Object.entries(opts)
@@ -163,7 +163,8 @@ function dialog(title, body, submit, ok = "Simpan") {
     '</button><button type="button" class="soft" data-close>Batal</button></div></form>';
   M.showModal();
   M.querySelector("[data-close]").onclick = () => M.close();
-  M.querySelector("form").onsubmit = async (ev) => {
+  const form = M.querySelector("form");
+  form.onsubmit = async (ev) => {
     ev.preventDefault();
     const b = ev.submitter;
     b.disabled = true;
@@ -178,6 +179,7 @@ function dialog(title, body, submit, ok = "Simpan") {
       b.disabled = false;
     }
   };
+  return form;
 }
 function defaultPage() {
   return S.pages.dashboard && ops()

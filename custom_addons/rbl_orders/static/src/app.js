@@ -268,7 +268,8 @@ page("products", "Produk dan Persediaan", "Operasional", ops, async () => {
   });
 });
 function productEdit(p, c) {
-  dialog(
+  const priceStep = 500;
+  const form = dialog(
     p.id ? "Perbarui produk dan stok" : "Tambah produk",
     input("name", "Nama produk", p.name, "text", true) +
       input("code", "Kode", p.code, "text", true) +
@@ -283,7 +284,7 @@ function productEdit(p, c) {
       ) +
       select("section", "Bagian", sections, p.section) +
       input("unit", "Satuan", p.unit || "pcs", "text", true) +
-      input("price", "Harga (Rp)", p.price ?? 0, "number", true) +
+      input("price", "Harga (Rp)", p.price ?? 0, "number", true, priceStep) +
       input("stock", "Stok tersedia", p.stock ?? 0, "number", true) +
       input("minimum", "Stok minimum", p.minimum ?? 0, "number", true) +
       input("reason", "Catatan perubahan") +
@@ -294,6 +295,22 @@ function productEdit(p, c) {
         p.active === false ? "no" : "yes",
       ),
     (f) => api("product", { ...f, id: p.id, active: f.active === "yes" }),
+  );
+  const price = form.elements.price;
+  form.noValidate = true;
+  form.addEventListener(
+    "submit",
+    (event) => {
+      // The step controls the spinner. Manually entered prices can be any nonnegative amount.
+      price.step = "any";
+      const valid = form.reportValidity();
+      price.step = priceStep;
+      if (!valid) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+      }
+    },
+    { capture: true },
   );
 }
 page("product", "Detail Produk", "", ops, async (id) => {
