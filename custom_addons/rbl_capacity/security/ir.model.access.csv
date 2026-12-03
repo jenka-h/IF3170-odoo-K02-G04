@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+acl_capacity_head,capacity_head,model_rbl_capacity,rbl_access.g_head,1,0,0,0
+acl_capacity_sp,capacity_sp,model_rbl_capacity,rbl_access.g_sp,1,0,0,0
+acl_capacity_sb,capacity_sb,model_rbl_capacity,rbl_access.g_sb,1,0,0,0
+acl_capacity_sk,capacity_sk,model_rbl_capacity,rbl_access.g_sk,1,0,0,0
+acl_capacity_cp,capacity_cp,model_rbl_capacity,rbl_access.g_cp,1,0,0,0
+acl_capacity_cb,capacity_cb,model_rbl_capacity,rbl_access.g_cb,1,0,0,0
+acl_capacity_ck,capacity_ck,model_rbl_capacity,rbl_access.g_ck,1,0,0,0
+acl_capacity_admin,capacity_admin,model_rbl_capacity,rbl_access.g_admin,1,0,0,0
