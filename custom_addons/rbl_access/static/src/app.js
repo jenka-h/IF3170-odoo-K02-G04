@@ -256,7 +256,7 @@ page(
         "Keamanan Akun",
         "<p>Sesi berakhir setelah 15 menit tanpa aktivitas.</p>" +
           btn("pw", "Ubah kata sandi") +
-          ' <a class="btn soft" href="/web/session/logout?redirect=/web/login">Keluar</a>',
+          ' <a class="btn danger" href="/web/session/logout?redirect=/web/login">Keluar</a>',
       ) +
       "</div>";
     act("edit", () =>

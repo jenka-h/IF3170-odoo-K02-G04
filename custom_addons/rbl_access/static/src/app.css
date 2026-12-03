@@ -151,9 +151,14 @@ p {
 .shell footer {
   margin-top: auto;
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 6px;
   font-size: 11px;
   color: var(--grey);
+}
+.shell footer .btn {
+  padding: 4px 8px;
 }
 .shell main {
   min-width: 0;
@@ -231,10 +236,12 @@ article {
   grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
 }
 .tools {
+  align-items: flex-end;
   margin: 0 0 14px;
 }
 .tools input,
 .tools select {
+  font-size: 1rem;
   width: auto;
   max-width: 100%;
   min-width: 98px;
