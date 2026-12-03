@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="category" model="ir.module.category">
+    <field name="name">SIP3T-RBL</field>
+  </record>
+  <record id="member" model="res.groups">
+    <field name="name">Akses aplikasi SIP3T-RBL</field>
+    <field name="implied_ids" eval="[(4,ref('base.group_user'))]"/>
+  </record>
+  <record id="g_head" model="res.groups">
+    <field name="name">Kepala Toko</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_sp" model="res.groups">
+    <field name="name">Supervisor Pelayanan</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_sb" model="res.groups">
+    <field name="name">Supervisor Bakery</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_sk" model="res.groups">
+    <field name="name">Supervisor Kitchen</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_cp" model="res.groups">
+    <field name="name">SC Pelayanan</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_cb" model="res.groups">
+    <field name="name">SC Bakery</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_ck" model="res.groups">
+    <field name="name">SC Kitchen</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_admin" model="res.groups">
+    <field name="name">Admin Operasional</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+  <record id="g_tech" model="res.groups">
+    <field name="name">Pengelola Teknis Sistem</field>
+    <field name="category_id" ref="category"/>
+    <field name="implied_ids" eval="[(4,ref('member'))]"/>
+  </record>
+</odoo>
