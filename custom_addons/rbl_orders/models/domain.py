@@ -189,6 +189,7 @@ class OrdersService(models.AbstractModel):
         )
         cat = self._record("rbl.category", vals["category_id"])
         ensure(cat.active, "Kategori nonaktif.")
+        vals["category_id"] = cat.id
         prod = self.env["rbl.product"].sudo()
         old = None
         if p.get("id"):
